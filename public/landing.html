@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KPI Fitness: Measure every detail. Improve together.</title>
+  <meta name="description" content="KPI Fitness memberships: gym access, classes, assessments and 1:1 coaching, all tracked against your own performance indicators.">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    :root { --card: #f6f6f6; --line: #ddd; }
+    @media (prefers-color-scheme: dark) { :root { --card: #1b1b1b; --line: #333; } }
+    html { scroll-behavior: smooth; }
+    a { color: inherit; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    header.site { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+    header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .logo { font-weight: 800; letter-spacing: .04em; text-decoration: none; }
+    .logo span { color: var(--accent); }
+    nav a { margin-left: 20px; text-decoration: none; color: var(--muted); font-size: .95rem; }
+    nav a:hover { color: var(--fg); }
+    @media (max-width: 600px) { nav a:not(.btn) { display: none; } }
+
+    .btn { display: inline-block; background: var(--accent); color: #fff !important; text-decoration: none;
+           border-radius: 6px; padding: 12px 20px; font-weight: 600; }
+    .btn.ghost { background: transparent; color: var(--fg) !important; border: 1px solid var(--muted); }
+    nav .btn { padding: 8px 14px; }
+
+    .hero { padding: 96px 0 72px; }
+    .hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.05; margin: 0 0 16px; max-width: 14ch; }
+    .hero h1 em { font-style: normal; color: var(--accent); }
+    .hero p { font-size: 1.2rem; color: var(--muted); max-width: 52ch; margin: 0 0 28px; }
+    .hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    section.block { padding: 64px 0; border-top: 1px solid var(--line); }
+    section.block > .wrap > h2 { font-size: 2rem; margin: 0 0 8px; }
+    .lede { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 24px; }
+    .card h3 { margin: 0 0 8px; }
+    .card p { margin: 0; color: var(--muted); }
+    .num { font-size: .85rem; font-weight: 700; color: var(--accent); letter-spacing: .08em; }
+
+    .toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 4px; margin-bottom: 24px; }
+    .toggle button { background: transparent; color: var(--fg); border-radius: 999px; padding: 8px 18px; }
+    .toggle button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+
+    .plan { display: flex; flex-direction: column; gap: 12px; }
+    .plan.featured { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .plan .tag { align-self: flex-start; font-size: .75rem; font-weight: 700; text-transform: uppercase;
+                 letter-spacing: .06em; background: var(--accent); color: #fff; border-radius: 4px; padding: 3px 8px; }
+    .price { font-size: 2.4rem; font-weight: 800; }
+    .price small { font-size: 1rem; font-weight: 400; color: var(--muted); }
+    .plan ul { margin: 0; padding-left: 18px; color: var(--muted); flex: 1; }
+    .plan li { margin: 4px 0; }
+    .note { font-size: .85rem; color: var(--muted); margin-top: 16px; }
+
+    table.services { width: 100%; border-collapse: collapse; }
+    .services td { padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .services td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+
+    .cta { text-align: center; padding: 80px 0; border-top: 1px solid var(--line); }
+    .cta h2 { font-size: 2.2rem; margin: 0 0 12px; }
+    .cta p { color: var(--muted); margin: 0 0 24px; }
+
+    footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: .9rem; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="#top">KPI<span>.</span>FITNESS</a>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#memberships">Memberships</a>
+        <a href="#services">Coaching</a>
+        <a class="btn" href="/">Join now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" style="max-width:none;padding:0">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Measure every detail. <em>Improve together.</em></h1>
+        <p>Training built around your own key performance indicators: we assess where you are, set clear targets, and track your progress month by month.</p>
+        <div class="ctas">
+          <a class="btn" href="#memberships">See memberships</a>
+          <a class="btn ghost" href="#services">Book an assessment</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <p class="lede">Every membership follows the same loop, so progress is something you can see, not just feel.</p>
+        <div class="grid">
+          <div class="card"><div class="num">01 · ASSESS</div><h3>Set your baseline</h3><p>Body composition, strength and conditioning measured on day one.</p></div>
+          <div class="card"><div class="num">02 · TRAIN</div><h3>Follow the plan</h3><p>Gym floor, classes or 1:1 coaching, depending on your tier.</p></div>
+          <div class="card"><div class="num">03 · REVIEW</div><h3>Track your KPIs</h3><p>Regular check-ins show what's moving and what to adjust next.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="memberships">
+      <div class="wrap">
+        <h2>Memberships</h2>
+        <p class="lede">Pay monthly or save with an annual plan. Change tier or cancel any time from your account.</p>
+
+        <div class="toggle" role="group" aria-label="Billing period">
+          <button type="button" data-interval="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" data-interval="annual" aria-pressed="false">Annual (2 months free)</button>
+        </div>
+
+        <div class="grid">
+          <article class="card plan">
+            <h3>Essential</h3>
+            <div class="price" data-monthly="35" data-annual="350"></div>
+            <ul>
+              <li>Gym floor access</li>
+              <li>Monthly progress check-in</li>
+            </ul>
+            <a class="btn ghost" href="/?plan=essential">Choose Essential</a>
+          </article>
+          <article class="card plan featured">
+            <span class="tag">Most popular</span>
+            <h3>Performance</h3>
+            <div class="price" data-monthly="55" data-annual="550"></div>
+            <ul>
+              <li>Everything in Essential</li>
+              <li>Unlimited classes</li>
+              <li>Quarterly body-composition and KPI assessments</li>
+            </ul>
+            <a class="btn" href="/?plan=performance">Choose Performance</a>
+          </article>
+          <article class="card plan">
+            <h3>Elite</h3>
+            <div class="price" data-monthly="95" data-annual="950"></div>
+            <ul>
+              <li>Everything in Performance</li>
+              <li>Monthly 1:1 coaching</li>
+              <li>Personalised programming</li>
+            </ul>
+            <a class="btn ghost" href="/?plan=elite">Choose Elite</a>
+          </article>
+        </div>
+        <p class="note">Prices include VAT where applicable. Payments are processed securely by Stripe.</p>
+      </div>
+    </section>
+
+    <section class="block" id="services">
+      <div class="wrap">
+        <h2>Coaching &amp; assessments</h2>
+        <p class="lede">Not ready for a membership, or want extra support? Book individual sessions. We'll send you an invoice you can pay online.</p>
+        <table class="services">
+          <tr><td>Personal training session (60 min)</td><td>£45</td></tr>
+          <tr><td>KPI performance assessment</td><td>£60</td></tr>
+          <tr><td>Corporate / team group session</td><td>£150</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>Start measuring what matters.</h2>
+        <p>Join online in a couple of minutes.</p>
+        <a class="btn" href="/">Become a member</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© KPI Fitness</span>
+      <a href="/">Manage my membership</a>
+    </div>
+  </footer>
+
+  <script>
+    // Prices mirror src/catalog.js (in pounds). Keep them in sync when pricing changes.
+    const buttons = document.querySelectorAll('[data-interval]');
+    function show(interval) {
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.interval === interval)));
+      document.querySelectorAll('.price').forEach((el) => {
+        el.innerHTML = `£${el.dataset[interval]}<small>/${interval === 'annual' ? 'year' : 'month'}</small>`;
+      });
+      document.querySelectorAll('.plan a').forEach((a) => {
+        const url = new URL(a.href);
+        url.searchParams.set('interval', interval);
+        a.href = url.pathname + url.search;
+      });
+    }
+    buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.interval)));
+    show('monthly');
+  </script>
+</body>
+</html>

@@ -30,3 +30,9 @@ document.querySelectorAll('[data-plan]').forEach((btn) =>
 );
 
 $('portal').addEventListener('click', () => go('/api/portal', me()));
+
+// Preselect choices passed from the landing page (/?plan=...&interval=...).
+const params = new URLSearchParams(window.location.search);
+if (['monthly', 'annual'].includes(params.get('interval'))) $('interval').value = params.get('interval');
+const chosen = document.querySelector(`[data-plan="${params.get('plan')}"]`);
+if (chosen) chosen.focus();
